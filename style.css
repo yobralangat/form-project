@@ -1,0 +1,123 @@
+@font-face {
+    font-family: 'norseregular';
+    src: url('norse-webfont.woff2') format('woff2'),
+         url('norse-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rebeccapurple;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    margin: 0;
+    box-sizing: border-box;
+    display: flex;
+    height: 100vh;
+    position: fixed;
+    margin-left: 200px;
+}
+
+.sidebar {
+    background-image: url(./photos/background_image.jpg);
+    height: 100%;
+    width: 30%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    align-content: center;
+    position: relative;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: rgb(0, 0, 0, 0.6);
+    font-family: norseregular;
+}
+
+.logo img {
+    height: 80px;
+}
+
+.logo h1 {
+    font-size: 60px;
+}
+
+form {
+    width: 50%;
+    background-color: antiquewhite;
+}
+
+.form-header {
+    font-weight: bold;
+    padding: 100px 80px 60px 40px;
+}
+
+.form-row {
+    padding-left: 40px;
+    padding-right: 80px;
+    height: 100/3%;
+}
+
+
+.form-row.legacy {
+    padding-left: 40px;
+    padding-right: 80px;
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+}
+
+input,
+label {
+    display: block;
+    font-size: 14px;
+}
+
+.input-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+}
+
+input {
+    width: 300px;
+    height: 24px;
+    border-radius: 6px;
+}
+
+input:invalid {
+    border: 2px solid red;
+}
+
+input:valid {
+    border: 2px solid green;
+}
+
+.form-row button {
+    border-radius: 8px;
+    background-color: green;
+    color: white;
+    height: 40px;
+    width: 200px;
+    font-size: 18px;
+}
+
+.form-row.button {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row a {
+    display: inline;
+}
+
